@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Dinesh R
 
-### Java Full Stack Developer | 2026 B.Tech Graduate
+### Java Full Stack Developer | B.Tech AI & Data Science Graduate
 
-I am a B.Tech graduate in Artificial Intelligence and Data Science, passionate about software development and building practical applications.
+I am a 2026 B.Tech graduate in Artificial Intelligence and Data Science, passionate about software development and building practical applications.
 
-I have knowledge of Java, Python, SQL, HTML, CSS, JavaScript, and React.js. Currently, I am focusing on Java Full Stack Development and improving my backend development and problem-solving skills.
+I have a strong foundation in programming, web development, databases, and problem-solving. Currently, I am focusing on Java Full Stack Development and expanding my backend development skills.
 
 ---
 
@@ -14,68 +14,93 @@ I have knowledge of Java, Python, SQL, HTML, CSS, JavaScript, and React.js. Curr
 - 💻 Interested in Java Full Stack Development
 - 🌱 Currently learning Spring Boot and REST API Development
 - 🧠 Practicing Data Structures and Algorithms
-- 🚀 Interested in building real-world software applications
+- 🚀 Interested in building real-world applications
 - 📍 Chennai, Tamil Nadu, India
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### 💻 Programming Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Frontend Development**
+\
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Backend Development**
+### 🎨 Frontend Development
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**Database**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+\
 
-**Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### ⚙️ Backend Development
+
+
+
+
+\
+
+
+### 🗄️ Database
+
+
+\
+
+
+### 🔧 Tools & IDE
+
+
+
+
+\
+
+
+### 📚 Core Concepts
+
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- Java Collections Framework
+- Java 8 Features
+- SQL and Database Management
+- REST API Fundamentals
+- MVC Architecture
+- Problem Solving
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. AI Mental Health Companion
+
 - Developed an AI-powered mental wellness application.
 - Implemented chatbot interaction, mood tracking, and wellness resources.
-- Technologies: React, Node.js, Python, FastAPI, Firebase, MongoDB.
+- Integrated AI-based sentiment analysis and multilingual support.
+
+**Technologies:** React, Node.js, Python, FastAPI, Firebase, MongoDB.
 
 ### 2. Gesture-to-Speech and Text Converter
-- Developed an application to convert hand gestures into text and speech.
-- Explored computer vision and gesture recognition.
-- Technologies: Python, Computer Vision, Machine Learning.
+
+- Developed a gesture recognition application.
+- Converts hand gestures into text and speech.
+- Explored computer vision and machine learning techniques.
+
+**Technologies:** Python, Computer Vision, Machine Learning.
 
 ### 3. Social Media Campaign Performance Tracker
+
 - Developed a dashboard to analyze social media campaign performance.
 - Analyzed CTR, CPC, Conversion Rate, and ROAS.
-- Technologies: Python, SQL, Excel, Power BI.
+- Created visual reports to understand campaign performance.
 
-### 4. IBM HR Analytics Dashboard
-- Created an interactive dashboard to analyze HR data.
-- Presented workforce insights through visual reports.
-- Technologies: Power BI, Data Analytics.
+**Technologies:** Python, SQL, Excel, Power BI.
+
+### 4. Flipkart Sentiment Analysis
+
+- Analyzed customer reviews and feedback.
+- Explored sentiment classification and text analysis.
+
+**Technologies:** Python, NLP, Data Analysis.
 
 ---
 
@@ -87,7 +112,7 @@ Anna University – Suguna College of Engineering
 
 2022 – 2026
 
-CGPA: 8.0 / 10
+**CGPA:** 8.0 / 10
 
 🏆 Second Prize for Academic Excellence
 
@@ -98,6 +123,7 @@ CGPA: 8.0 / 10
 - Python Full Stack Training – Infosys Foundation / ICT Academy
 - Data Analysis with Python – freeCodeCamp
 - Google Data Analytics Foundations
+- Google Cloud Data Transformation
 - Deloitte Data Analytics Job Simulation
 - Participated in 24-Hour Kalam World Record Codeathon and won coding challenge prizes.
 
@@ -105,18 +131,32 @@ CGPA: 8.0 / 10
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=dineshrk2005&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=dineshrk2005\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dineshrk2005&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dineshrk2005\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
+---
+
+## 🔥 GitHub Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=dineshrk2005&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=dineshrk2005\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=dineshrk2005&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=dineshrk2005\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
-- GitHub: https://github.com/YOUR_USERNAME
+\<p align="left">   \<a href="[https://github.com/dineshrk2005](https://github.com/dineshrk2005)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/dinesh-r-10k32005/](https://www.linkedin.com/in/dinesh-r-10k32005/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:dineshrk1032005\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+📧 **Email:** [dineshrk1032005@gmail.com](mailto\:dineshrk1032005@gmail.com)
+
+📍 **Location:** Chennai, Tamil Nadu, India
 
 ---
 
-**"Keep Learning | Keep Building | Keep Growing 🚀"**
+\<p align="center">
+&#x20; \<b>Code | Learn | Build | Grow 🚀\</b>
+\</p>
