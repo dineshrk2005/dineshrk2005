@@ -95,11 +95,17 @@ CGPA: 8.0 / 10
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
+## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true)
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&theme=github-compact\&hide_border=true)" width="100%" />
+\</p>
 
 ---
 
